@@ -1,0 +1,17 @@
+Bot files: 
+.npm/
+config.js (4.9KB)
+database.json (221.0KB)
+developer_info.txt (0.0KB)
+handler.js (26.4KB)
+index.js (29.9KB)
+lib/
+node_modules/
+package-lock.json (200.1KB)
+package.json (1.3KB)
+plugins/
+restart.txt (0.0KB)
+sessions/
+src/
+tmp/
+مطور.txt (0.1KB)
